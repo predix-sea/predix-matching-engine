@@ -1,0 +1,21 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+  rabbitmq:
+    listener:
+      simple:
+        auto-startup: false
+
+predix:
+  matching:
+    retry-scheduler-ms: 999999999
+  clients:
+    market-schema:
+      mock: true
+
+logging:
+  level:
+    com.predix.matching: DEBUG
